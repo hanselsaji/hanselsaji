@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Hansel Saji, cybersecurity and IoT">
+  <img src="assets/banner.svg" width="100%" alt="Hansel Saji, cybersecurity and IoT, with a dotted portrait">
 </p>
 
 <p align="center">
